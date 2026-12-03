@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+
+# Dataset
+data/*.csv
+!data/batch_input.csv
+
+# Generated outputs
+artifacts/baseline_model.pkl
+artifacts/random_forest_model.pkl
+artifacts/model_comparison.csv
+artifacts/threshold_analysis.csv
+artifacts/final_evaluation.csv
+artifacts/confusion_matrix.png
+artifacts/precision_recall_curve.png
+artifacts/batch_predictions.csv
